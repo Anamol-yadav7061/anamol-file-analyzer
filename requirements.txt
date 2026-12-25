@@ -1,0 +1,4 @@
+# No required third-party packages — Python 3.9+ standard library only.
+# Optional system tools for deeper metadata (auto-detected when present):
+#   exiftool  -> full EXIF/IPTC/XMP tags for photos & videos
+#   ffprobe   -> video/audio codecs, duration, bitrate, frame rate (from ffmpeg)

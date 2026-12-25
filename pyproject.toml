@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anamol-file-analyzer"
+version = "1.0.0"
+description = "Cross-platform analyzer for photos, videos, and any file — metadata, GPS, hashes, and safety checks"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Anamol" }]
+keywords = ["metadata", "exif", "gps", "file-analyzer", "photo", "video", "forensics", "cross-platform"]
+dependencies = []
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: Android",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Security",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+analyze = "anamol_analyzer.cli:main"
+photo = "anamol_analyzer.cli:main"
+fileinfo = "anamol_analyzer.cli:main"
+anamol-analyze = "anamol_analyzer.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Anamol-yadav7061/anamol-file-analyzer"
+Repository = "https://github.com/Anamol-yadav7061/anamol-file-analyzer"
+Issues = "https://github.com/Anamol-yadav7061/anamol-file-analyzer/issues"
+
+[tool.setuptools]
+packages = ["anamol_analyzer"]
